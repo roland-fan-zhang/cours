@@ -1,1 +1,1 @@
-# cours
+Template de cours
